@@ -29,6 +29,7 @@ animations = [{
 
 [node name="Cookie" type="Node2D" unique_id=926695210]
 script = ExtResource("1_cd8qg")
+clicks = 100000
 
 [node name="ClicksCounter" type="Label" parent="." unique_id=1584664651]
 offset_left = 14.0

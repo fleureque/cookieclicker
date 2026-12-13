@@ -22,26 +22,28 @@ func _on_toggle_shop_vis_pressed() -> void:
 		shop_vis = true
 		$toggle_shop_vis.text = "Hide Shop"
 
+
 func _on_speed_up_pressed() -> void:
 	if speed_multiply:
 		speed_multiply = false
 		%cookie/CookieBody.speed /= 2
 		%shop.cookie_increment /= 3
 		%shop.cookie_increment = int(%shop.cookie_increment)
-		%shop/Stats.text = "1 click = " + str(%shop.cookie_increment) + " cookies!\n(1 cookie = 1 coin)"
+		reassign_stats()
 		$speed_up.text =  "Speed up cookie (2x), earn 3x cookies! (Inactive)"
 	else:
 		speed_multiply = true
 		%cookie/CookieBody.speed *= 2
 		%shop.cookie_increment = int(%shop.cookie_increment * 3)
-		%shop/Stats.text = ("1 click = " + str(%shop.cookie_increment) + 
+		reassign_stats()
+		$speed_up.text =  "Speed up cookie (2x), earn 3x cookies! (Active)" 
+		
+func reassign_stats():
+	%shop/Stats.text = ("1 click = " + str(%shop.cookie_increment) + 
 		" cookies!\n(1 cookie = 1 coin)" 
 		+ "\nGrandmas: " + str(%shop.grandmas) + 
 		"\nLove: " + str(%shop.love)
 		+ " (get love from unlocking story chapters)")
-		$speed_up.text =  "Speed up cookie (2x), earn 3x cookies! (Active)" 
-		
-
 
 func _on_about_pressed() -> void:
 	var is_expanded = $about.get_meta("expanded")

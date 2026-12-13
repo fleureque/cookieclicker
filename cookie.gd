@@ -1,7 +1,7 @@
 extends Node2D
 
 @onready var character_body_2d: CharacterBody2D = $CookieBody
-var clicks = 0
+@export var clicks = 0
 
 func _ready() -> void:
 	character_body_2d.input_pickable = true

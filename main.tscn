@@ -20,3 +20,5 @@ unique_name_in_owner = true
 unique_name_in_owner = true
 
 [node name="story" parent="." unique_id=850780236 instance=ExtResource("5_lquwl")]
+metadata/chapter = 1
+metadata/line = 1

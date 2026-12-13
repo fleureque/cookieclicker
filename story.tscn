@@ -16,8 +16,8 @@ metadata/chapter = 0
 layout_mode = 0
 offset_left = 48.0
 offset_top = 460.0
-offset_right = 390.0
-offset_bottom = 626.0
+offset_right = 438.0
+offset_bottom = 578.0
 text = "Story will be shown here."
 autowrap_mode = 3
 
@@ -31,8 +31,11 @@ text = "Show next chapter (x cookies needed)"
 
 [node name="ClickToContinue" type="Button" parent="." unique_id=1106402289]
 layout_mode = 0
-offset_right = 8.0
-offset_bottom = 8.0
+offset_left = 54.0
+offset_top = 592.0
+offset_right = 212.0
+offset_bottom = 635.0
+text = "Click to continue"
 
 [connection signal="pressed" from="ShowChapter" to="." method="_on_show_chapter_pressed"]
 [connection signal="pressed" from="ClickToContinue" to="." method="_on_click_to_continue_pressed"]
