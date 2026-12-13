@@ -1,6 +1,14 @@
 [gd_scene format=3 uid="uid://c68kkqepb1kf0"]
 
 [ext_resource type="Script" uid="uid://iej1dswko2ve" path="res://main.gd" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://co46ynxcf4spv" path="res://cookie.tscn" id="2_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://cutkosxqi43eh" path="res://shop.tscn" id="3_h2yge"]
 
 [node name="Node2D" type="Node2D" unique_id=869267729]
 script = ExtResource("1_ig7tw")
+
+[node name="cookie" parent="." unique_id=926695210 instance=ExtResource("2_0xm2m")]
+position = Vector2(320, 200)
+
+[node name="shop" parent="." unique_id=517592777 instance=ExtResource("3_h2yge")]
+unique_name_in_owner = true

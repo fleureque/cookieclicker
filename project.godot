@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="cookieclicker"
-run/main_scene="uid://co46ynxcf4spv"
+run/main_scene="uid://c68kkqepb1kf0"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 

@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://cutkosxqi43eh"]
+
+[ext_resource type="Script" uid="uid://dynq1x0kfnob0" path="res://shop.gd" id="1_viryw"]
+
+[node name="Shop" type="Node2D" unique_id=517592777]
+script = ExtResource("1_viryw")
+
+[node name="add_click" type="Button" parent="." unique_id=1896561419]
+offset_left = 893.0
+offset_top = 81.0
+offset_right = 1122.0
+offset_bottom = 136.0
+text = "Add 1 click ($20)"
+
+[node name="Stats" type="Label" parent="." unique_id=1726337241]
+offset_left = 906.0
+offset_top = 13.0
+offset_right = 1115.0
+offset_bottom = 62.0
+text = "1 click = 1 coin!
+Current cookies per click: 1"
+
+[node name="Coins" type="Label" parent="." unique_id=1999763444]
+offset_left = 467.0
+offset_top = 10.0
+offset_right = 528.0
+offset_bottom = 33.0
+text = "Coins: 0"
+
+[connection signal="pressed" from="add_click" to="." method="_on_add_click_pressed"]
