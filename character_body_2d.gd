@@ -1,7 +1,7 @@
 extends CharacterBody2D
 
 
-const SPEED = 500.0
+var speed = 300.0
 const JUMP_VELOCITY = -400.0
 var motion = "left"
 var direction = -1
@@ -14,7 +14,7 @@ func _physics_process(delta: float) -> void:
 			motion = "right"
 			direction = 1
 	elif motion == "right":
-		if world_pos[0] > 1000:
+		if world_pos[0] > 700:
 			motion = "left"
 			direction = -1
 	
@@ -23,8 +23,8 @@ func _physics_process(delta: float) -> void:
 	# As good practice, you should replace UI actions with custom gameplay actions.
 	
 	if direction:
-		velocity.x = direction * SPEED
+		velocity.x = direction * speed
 	else:
-		velocity.x = move_toward(velocity.x, 0, SPEED)
+		velocity.x = move_toward(velocity.x, 0, speed)
 
 	move_and_slide()

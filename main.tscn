@@ -3,12 +3,17 @@
 [ext_resource type="Script" uid="uid://iej1dswko2ve" path="res://main.gd" id="1_ig7tw"]
 [ext_resource type="PackedScene" uid="uid://co46ynxcf4spv" path="res://cookie.tscn" id="2_0xm2m"]
 [ext_resource type="PackedScene" uid="uid://cutkosxqi43eh" path="res://shop.tscn" id="3_h2yge"]
+[ext_resource type="PackedScene" uid="uid://c3hdkgqefikxj" path="res://main_ui.tscn" id="4_1bvp3"]
 
 [node name="Node2D" type="Node2D" unique_id=869267729]
 script = ExtResource("1_ig7tw")
 
 [node name="cookie" parent="." unique_id=926695210 instance=ExtResource("2_0xm2m")]
+unique_name_in_owner = true
 position = Vector2(320, 200)
 
 [node name="shop" parent="." unique_id=517592777 instance=ExtResource("3_h2yge")]
+unique_name_in_owner = true
+
+[node name="main_ui" parent="." unique_id=2094154819 instance=ExtResource("4_1bvp3")]
 unique_name_in_owner = true

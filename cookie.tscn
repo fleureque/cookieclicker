@@ -27,7 +27,7 @@ animations = [{
 "speed": 5.0
 }]
 
-[node name="Node2D" type="Node2D" unique_id=926695210]
+[node name="Cookie" type="Node2D" unique_id=926695210]
 script = ExtResource("1_cd8qg")
 
 [node name="ClicksCounter" type="Label" parent="." unique_id=1584664651]
@@ -35,22 +35,24 @@ offset_left = 14.0
 offset_top = 151.0
 offset_right = 143.0
 offset_bottom = 174.0
+theme_override_font_sizes/font_size = 32
 text = "Cookies: 0"
 
-[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=622288323]
+[node name="CookieBody" type="CharacterBody2D" parent="." unique_id=622288323]
+unique_name_in_owner = true
 script = ExtResource("2_cl6ut")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=2052278850]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CookieBody" unique_id=2052278850]
 position = Vector2(85, 75)
 scale = Vector2(5.875, 5.6875)
 shape = SubResource("CircleShape2D_1crhd")
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="CharacterBody2D" unique_id=687235184]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="CookieBody" unique_id=687235184]
 position = Vector2(78, 75)
 scale = Vector2(5.875, 5.6875)
 sprite_frames = SubResource("SpriteFrames_1crhd")
 
-[node name="CookieAnimationTimer" type="Timer" parent="CharacterBody2D" unique_id=863914590]
+[node name="CookieAnimationTimer" type="Timer" parent="CookieBody" unique_id=863914590]
 wait_time = 0.007
 
-[connection signal="timeout" from="CharacterBody2D/CookieAnimationTimer" to="." method="_on_cookie_animation_timer_timeout"]
+[connection signal="timeout" from="CookieBody/CookieAnimationTimer" to="." method="_on_cookie_animation_timer_timeout"]

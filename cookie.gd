@@ -1,6 +1,6 @@
 extends Node2D
 
-@onready var character_body_2d: CharacterBody2D = $CharacterBody2D
+@onready var character_body_2d: CharacterBody2D = $CookieBody
 var clicks = 0
 
 func _ready() -> void:
@@ -14,11 +14,11 @@ func _on_character_input_event(viewport: Node, event: InputEvent, shape_idx: int
 		clicks += cookie_increment
 		$ClicksCounter.text = "Cookies: " + str(clicks)
 		%shop.coins += %shop.cookie_increment
-		%shop/Coins.text = "Coins: " + str(%shop.coins)
-		$CharacterBody2D/CookieAnimationTimer.start(0.1)
-		$CharacterBody2D/AnimatedSprite2D.animation = "clicked"
+		%main_ui/Coins.text = "Coins: " + str(%shop.coins)
+		$CookieBody/CookieAnimationTimer.start(0.1)
+		$CookieBody/AnimatedSprite2D.animation = "clicked"
 		
 
 
 func _on_cookie_animation_timer_timeout() -> void:
-	$CharacterBody2D/AnimatedSprite2D.animation = "default"
+	$CookieBody/AnimatedSprite2D.animation = "default"

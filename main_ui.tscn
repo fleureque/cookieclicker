@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://c3hdkgqefikxj"]
+
+[ext_resource type="Script" uid="uid://blag7kct112jr" path="res://main_ui.gd" id="1_2ppmm"]
+[ext_resource type="Texture2D" uid="uid://dt43qfx8lydrk" path="res://kitty.png" id="2_w37m7"]
+
+[node name="main_ui" type="Control" unique_id=2094154819]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_2ppmm")
+
+[node name="toggle_shop_vis" type="Button" parent="." unique_id=1494389059]
+layout_mode = 0
+offset_left = 1046.0
+offset_top = 556.0
+offset_right = 1133.0
+offset_bottom = 587.0
+text = "Hide Shop"
+
+[node name="speed_up" type="Button" parent="." unique_id=1394595456]
+layout_mode = 0
+offset_left = 763.0
+offset_top = 509.0
+offset_right = 1138.0
+offset_bottom = 540.0
+text = "Speed up cookie (2x), earn 3x cookies! (Inactive)"
+
+[node name="Coins" type="Label" parent="." unique_id=1173964840]
+layout_mode = 0
+offset_left = 467.0
+offset_top = 10.0
+offset_right = 528.0
+offset_bottom = 33.0
+theme_override_font_sizes/font_size = 25
+text = "Coins: 0"
+
+[node name="about" type="Button" parent="." unique_id=1471734555]
+layout_mode = 0
+offset_right = 248.0
+offset_bottom = 77.0
+text = "Show Credits"
+autowrap_mode = 3
+metadata/expanded = false
+
+[node name="Kitty" type="Sprite2D" parent="." unique_id=1747415169]
+position = Vector2(648, 577)
+scale = Vector2(4.3125, 4.28125)
+texture = ExtResource("2_w37m7")
+
+[connection signal="pressed" from="toggle_shop_vis" to="." method="_on_toggle_shop_vis_pressed"]
+[connection signal="pressed" from="speed_up" to="." method="_on_speed_up_pressed"]
+[connection signal="pressed" from="about" to="." method="_on_about_pressed"]
