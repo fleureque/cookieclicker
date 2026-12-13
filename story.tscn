@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://bh30km3m6tmpx"]
 
+[ext_resource type="Script" uid="uid://bsw14vy8y2s86" path="res://story.gd" id="1_76aiv"]
+
 [node name="story" type="Control" unique_id=850780236]
 layout_mode = 3
 anchors_preset = 15
@@ -7,3 +9,30 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_76aiv")
+metadata/chapter = 0
+
+[node name="TextBox" type="Label" parent="." unique_id=1894620573]
+layout_mode = 0
+offset_left = 48.0
+offset_top = 460.0
+offset_right = 390.0
+offset_bottom = 626.0
+text = "Story will be shown here."
+autowrap_mode = 3
+
+[node name="ShowChapter" type="Button" parent="." unique_id=1877058855]
+layout_mode = 0
+offset_left = 43.0
+offset_top = 406.0
+offset_right = 196.0
+offset_bottom = 437.0
+text = "Show next chapter (x cookies needed)"
+
+[node name="ClickToContinue" type="Button" parent="." unique_id=1106402289]
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 8.0
+
+[connection signal="pressed" from="ShowChapter" to="." method="_on_show_chapter_pressed"]
+[connection signal="pressed" from="ClickToContinue" to="." method="_on_click_to_continue_pressed"]

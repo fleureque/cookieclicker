@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://co46ynxcf4spv" path="res://cookie.tscn" id="2_0xm2m"]
 [ext_resource type="PackedScene" uid="uid://cutkosxqi43eh" path="res://shop.tscn" id="3_h2yge"]
 [ext_resource type="PackedScene" uid="uid://c3hdkgqefikxj" path="res://main_ui.tscn" id="4_1bvp3"]
+[ext_resource type="PackedScene" uid="uid://bh30km3m6tmpx" path="res://story.tscn" id="5_lquwl"]
 
 [node name="Node2D" type="Node2D" unique_id=869267729]
 script = ExtResource("1_ig7tw")
@@ -17,3 +18,5 @@ unique_name_in_owner = true
 
 [node name="main_ui" parent="." unique_id=2094154819 instance=ExtResource("4_1bvp3")]
 unique_name_in_owner = true
+
+[node name="story" parent="." unique_id=850780236 instance=ExtResource("5_lquwl")]
