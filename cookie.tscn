@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://co46ynxcf4spv"]
+
+[ext_resource type="Texture2D" uid="uid://dqerxxycf00ld" path="res://cookie.png" id="1_0fkkf"]
+[ext_resource type="Script" uid="uid://c86cqeathkex4" path="res://cookie.gd" id="1_cd8qg"]
+[ext_resource type="Script" uid="uid://cfmsyje32lt3n" path="res://character_body_2d.gd" id="2_cl6ut"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_1crhd"]
+radius = 11.926564
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_1crhd"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_0fkkf")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Node2D" type="Node2D" unique_id=926695210]
+script = ExtResource("1_cd8qg")
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=622288323]
+script = ExtResource("2_cl6ut")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=2052278850]
+position = Vector2(85, 75)
+scale = Vector2(5.875, 5.6875)
+shape = SubResource("CircleShape2D_1crhd")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="CharacterBody2D" unique_id=687235184]
+position = Vector2(78, 75)
+scale = Vector2(5.875, 5.6875)
+sprite_frames = SubResource("SpriteFrames_1crhd")
+
+[node name="ClicksCounter" type="Label" parent="CharacterBody2D" unique_id=1584664651]
+offset_left = 14.0
+offset_top = 151.0
+offset_right = 143.0
+offset_bottom = 174.0
+text = "Clicks:"
