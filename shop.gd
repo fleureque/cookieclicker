@@ -19,6 +19,7 @@ func _on_add_click_pressed() -> void:
 		cookie_increment += 1
 		coins -= upgrade_price
 		upgrade_price = int(upgrade_price * 2.5)
+		%Stats.text = "1 click = " + str(cookie_increment) + " coins! (1 cookie = 1 coin)" 
 	else:
 		pass
-	$add_click.text = "Add 1 click per click ($" + str(upgrade_price) + ")"
+	$add_click.text = "Add 1 cookie per click ($" + str(upgrade_price) + ")"
