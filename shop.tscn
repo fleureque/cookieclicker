@@ -10,16 +10,16 @@ offset_left = 893.0
 offset_top = 81.0
 offset_right = 1122.0
 offset_bottom = 136.0
-text = "Add 1 click ($20)"
+text = "Add 1 cookie per click ($20)"
 
 [node name="Stats" type="Label" parent="." unique_id=1726337241]
 unique_name_in_owner = true
-offset_left = 906.0
-offset_top = 13.0
-offset_right = 1115.0
-offset_bottom = 62.0
-text = "1 click = 1 coin!
-Current cookies per click: 1"
+offset_left = 897.0
+offset_top = 12.0
+offset_right = 1106.0
+offset_bottom = 61.0
+text = "1 click = 1 cookie!
+(1 cookie = 1 coin)"
 
 [node name="Coins" type="Label" parent="." unique_id=1999763444]
 offset_left = 467.0

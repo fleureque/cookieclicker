@@ -12,7 +12,7 @@ func _on_character_input_event(viewport: Node, event: InputEvent, shape_idx: int
 	if event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_LEFT:
 		var cookie_increment = %shop.cookie_increment
 		clicks += cookie_increment
-		$CharacterBody2D/ClicksCounter.text = "Cookies: " + str(clicks)
+		$ClicksCounter.text = "Cookies: " + str(clicks)
 		%shop.coins += %shop.cookie_increment
 		%shop/Coins.text = "Coins: " + str(%shop.coins)
 		$CharacterBody2D/CookieAnimationTimer.start(0.1)
