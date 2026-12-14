@@ -27,7 +27,7 @@ offset_left = 43.0
 offset_top = 406.0
 offset_right = 196.0
 offset_bottom = 437.0
-text = "Show next chapter (x cookies needed)"
+text = "Show next chapter (20 cookies needed)"
 
 [node name="ClickToContinue" type="Button" parent="." unique_id=1106402289]
 layout_mode = 0

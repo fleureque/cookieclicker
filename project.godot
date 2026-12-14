@@ -12,26 +12,13 @@ config_version=5
 
 config/name="cookieclicker"
 run/main_scene="uid://c68kkqepb1kf0"
-config/features=PackedStringArray("4.7", "GL Compatibility")
-config/icon="res://icon.svg"
-
-[display]
-
-window/stretch/mode="canvas_items"
-window/stretch/aspect="expand"
+config/features=PackedStringArray("4.7")
 
 [editor_plugins]
 
 enabled=PackedStringArray("res://addons/godot_super-wakatime/plugin.cfg")
 
-[physics]
-
-3d/physics_engine="Jolt Physics"
-
 [rendering]
 
 textures/canvas_textures/default_texture_filter=0
-rendering_device/driver.windows="d3d12"
-renderer/rendering_method="gl_compatibility"
-renderer/rendering_method.mobile="gl_compatibility"
-environment/defaults/default_clear_color=Color(1.92523e-07, 0.35132656, 0.33355057, 1)
+environment/defaults/default_clear_color=Color(0.15565014, 0.25919682, 0.32254282, 1)

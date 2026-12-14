@@ -24,9 +24,11 @@ Grandmas: 0
 Love: 0 (get love from unlocking story chapters)"
 autowrap_mode = 3
 
-[node name="add_grandma" type="Button" parent="." unique_id=1582545846]
-offset_right = 8.0
-offset_bottom = 8.0
+[node name="add_oven" type="Button" parent="." unique_id=994365501]
+offset_left = 910.0
+offset_top = 277.0
+offset_right = 1127.0
+offset_bottom = 308.0
+text = "add oven (2 cookies/sec)"
 
 [connection signal="pressed" from="add_click" to="." method="_on_add_click_pressed"]
-[connection signal="pressed" from="add_grandma" to="." method="_on_add_grandma_pressed"]
