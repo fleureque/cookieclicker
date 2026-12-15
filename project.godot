@@ -21,4 +21,4 @@ enabled=PackedStringArray("res://addons/godot_super-wakatime/plugin.cfg")
 [rendering]
 
 textures/canvas_textures/default_texture_filter=0
-environment/defaults/default_clear_color=Color(0.15565014, 0.25919682, 0.32254282, 1)
+environment/defaults/default_clear_color=Color(0.9049813, 0.63787955, 0.85636604, 1)

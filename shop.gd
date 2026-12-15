@@ -1,6 +1,6 @@
 extends Node2D
 
-var coins = 0
+var coins = 300
 var cookie_increment = 1
 var upgrade_price = 20
 var grandmas = 0
@@ -24,17 +24,13 @@ func _on_add_click_pressed() -> void:
 		coins -= upgrade_price
 		upgrade_price = int(upgrade_price * 2.5)
 		%Stats.text = ("1 click = " + str(cookie_increment) + 
-		" cookies!\n(1 cookie = 1 coin)" 
-		+ "\nGrandmas: " + str(grandmas) + 
+		" cookies!\n(1 cookie = 1 coin)" +
 		"\nLove: " + str(love)
 		+ " (get love from unlocking story chapters)")
-		 
 	else:
 		pass
 	$add_click.text = "+1 cookie per click ($" + str(upgrade_price) + ")"
 
 
-func _on_add_grandma_pressed() -> void:
-	if love > love_requirement:
-		love -= love_requirement
-		grandmas += 1
+func _on_add_oven_pressed() -> void:
+	pass # Replace with function body.

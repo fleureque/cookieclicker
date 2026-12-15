@@ -32,3 +32,4 @@ offset_bottom = 308.0
 text = "add oven (2 cookies/sec)"
 
 [connection signal="pressed" from="add_click" to="." method="_on_add_click_pressed"]
+[connection signal="pressed" from="add_oven" to="." method="_on_add_oven_pressed"]
