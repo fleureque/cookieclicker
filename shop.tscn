@@ -31,7 +31,7 @@ offset_top = 272.0
 offset_right = 1131.0
 offset_bottom = 309.0
 theme_override_font_sizes/font_size = 30
-text = "Oven ($20), 0/s"
+text = "Add oven ($20), 0/s"
 
 [node name="OvenIncrement" type="Label" parent="." unique_id=1175914426]
 offset_left = 773.0
@@ -44,7 +44,39 @@ theme_override_font_sizes/font_size = 50
 
 [node name="FlashTimer" type="Timer" parent="." unique_id=335702614]
 
+[node name="AddTank" type="Button" parent="." unique_id=1748935647]
+offset_left = 861.0
+offset_top = 332.0
+offset_right = 1130.0
+offset_bottom = 369.0
+theme_override_font_sizes/font_size = 30
+text = "Add tank ($60), 0/s"
+
+[node name="TankIncrement" type="Label" parent="." unique_id=1467787164]
+offset_left = 789.0
+offset_top = 330.0
+offset_right = 851.0
+offset_bottom = 378.0
+theme_override_font_sizes/font_size = 50
+
+[node name="AddMixer" type="Button" parent="." unique_id=1218082090]
+offset_left = 866.0
+offset_top = 393.0
+offset_right = 1130.0
+offset_bottom = 430.0
+theme_override_font_sizes/font_size = 30
+text = "Add mixer ($150), 0/s"
+
+[node name="MixerIncrement" type="Label" parent="." unique_id=1596650130]
+offset_left = 784.0
+offset_top = 390.0
+offset_right = 849.0
+offset_bottom = 438.0
+theme_override_font_sizes/font_size = 50
+
 [connection signal="pressed" from="AddClick" to="." method="_on_add_click_pressed"]
 [connection signal="pressed" from="AddOven" to="." method="_on_add_oven_pressed"]
 [connection signal="timeout" from="SecondTimer" to="." method="_on_second_timer_timeout"]
 [connection signal="timeout" from="FlashTimer" to="." method="_on_flash_timer_timeout"]
+[connection signal="pressed" from="AddTank" to="." method="_on_add_tank_pressed"]
+[connection signal="pressed" from="AddMixer" to="." method="_on_add_mixer_pressed"]
