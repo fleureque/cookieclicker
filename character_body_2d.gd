@@ -14,7 +14,7 @@ func _physics_process(delta: float) -> void:
 			motion = "right"
 			direction = 1
 	elif motion == "right":
-		if world_pos[0] > 700:
+		if world_pos[0] > 550:
 			motion = "left"
 			direction = -1
 	

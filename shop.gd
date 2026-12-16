@@ -4,12 +4,13 @@ var coins = 300
 var cookie_increment = 1
 var upgrade_price = 20
 var love = 0
-var love_requirement = 1
+var oven_price = 20
+var ovens = 0
 
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	pass # Replace with function body.
+	$SecondTimer.start(0.1)
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
@@ -17,19 +18,45 @@ func _process(delta: float) -> void:
 	pass
 
 
+func modify_stats():
+	%Stats.text = ("1 click = " + str(cookie_increment) + 
+	" cookies!\n(1 cookie = 1 coin)" +
+	"\nLove: " + str(love)
+	+ " (get love from unlocking story chapters)")
+	
 func _on_add_click_pressed() -> void:
 	if coins > upgrade_price:
 		cookie_increment += 1
 		coins -= upgrade_price
 		upgrade_price = int(upgrade_price * 2.5)
-		%Stats.text = ("1 click = " + str(cookie_increment) + 
-		" cookies!\n(1 cookie = 1 coin)" +
-		"\nLove: " + str(love)
-		+ " (get love from unlocking story chapters)")
+		modify_stats()
 	else:
 		pass
-	$add_click.text = "+1 cookie per click ($" + str(upgrade_price) + ")"
+	$AddClick.text = "+1 cookie per click ($" + str(upgrade_price) + ")"
 
 
 func _on_add_oven_pressed() -> void:
-	pass # Replace with function body.
+	if coins > oven_price:
+		coins -= oven_price
+		ovens += 1
+		oven_price = int(oven_price * 1.3)
+		$AddOven.text = "Add oven ($" + str(oven_price) + "), " + str(ovens) + "/s"
+		
+
+
+func _on_second_timer_timeout() -> void:
+	if ovens:
+		var oven_increment = ovens * 1
+		$OvenIncrement.text = "+" + str(oven_increment)
+		coins += oven_increment
+		%cookie.clicks += oven_increment
+		modify_stats()
+	
+	$SecondTimer.start(1)
+	$FlashTimer.start(0.3)
+	
+
+
+func _on_flash_timer_timeout() -> void:
+	if $OvenIncrement.text:
+		$OvenIncrement.text = ""

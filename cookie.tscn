@@ -56,4 +56,9 @@ sprite_frames = SubResource("SpriteFrames_1crhd")
 [node name="CookieAnimationTimer" type="Timer" parent="CookieBody" unique_id=863914590]
 wait_time = 0.007
 
+[node name="CookieAdd" type="Label" parent="." unique_id=373552370]
+offset_right = 40.0
+offset_bottom = 15.0
+theme_override_font_sizes/font_size = 50
+
 [connection signal="timeout" from="CookieBody/CookieAnimationTimer" to="." method="_on_cookie_animation_timer_timeout"]

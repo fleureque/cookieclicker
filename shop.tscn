@@ -5,7 +5,7 @@
 [node name="Shop" type="Node2D" unique_id=517592777]
 script = ExtResource("1_viryw")
 
-[node name="add_click" type="Button" parent="." unique_id=1896561419]
+[node name="AddClick" type="Button" parent="." unique_id=1896561419]
 offset_left = 863.0
 offset_top = 203.0
 offset_right = 1132.0
@@ -25,13 +25,26 @@ text = "1 click = 1 cookie!
 Love: 0 (get love from unlocking story chapters)"
 autowrap_mode = 3
 
-[node name="add_oven" type="Button" parent="." unique_id=994365501]
+[node name="AddOven" type="Button" parent="." unique_id=994365501]
 offset_left = 861.0
 offset_top = 272.0
 offset_right = 1131.0
 offset_bottom = 309.0
 theme_override_font_sizes/font_size = 30
-text = "add oven (2 cookies/sec)"
+text = "Oven ($20), 0/s"
 
-[connection signal="pressed" from="add_click" to="." method="_on_add_click_pressed"]
-[connection signal="pressed" from="add_oven" to="." method="_on_add_oven_pressed"]
+[node name="OvenIncrement" type="Label" parent="." unique_id=1175914426]
+offset_left = 773.0
+offset_top = 271.0
+offset_right = 842.0
+offset_bottom = 310.0
+theme_override_font_sizes/font_size = 50
+
+[node name="SecondTimer" type="Timer" parent="." unique_id=651535598]
+
+[node name="FlashTimer" type="Timer" parent="." unique_id=335702614]
+
+[connection signal="pressed" from="AddClick" to="." method="_on_add_click_pressed"]
+[connection signal="pressed" from="AddOven" to="." method="_on_add_oven_pressed"]
+[connection signal="timeout" from="SecondTimer" to="." method="_on_second_timer_timeout"]
+[connection signal="timeout" from="FlashTimer" to="." method="_on_flash_timer_timeout"]
