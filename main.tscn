@@ -11,7 +11,7 @@ script = ExtResource("1_ig7tw")
 
 [node name="cookie" parent="." unique_id=926695210 instance=ExtResource("2_0xm2m")]
 unique_name_in_owner = true
-position = Vector2(320, 200)
+position = Vector2(320, 156)
 
 [node name="shop" parent="." unique_id=517592777 instance=ExtResource("3_h2yge")]
 unique_name_in_owner = true

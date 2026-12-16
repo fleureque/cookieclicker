@@ -3,7 +3,6 @@ extends Node2D
 var coins = 300
 var cookie_increment = 1
 var upgrade_price = 20
-var grandmas = 0
 var love = 0
 var love_requirement = 1
 

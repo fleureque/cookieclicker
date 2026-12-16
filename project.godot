@@ -18,7 +18,11 @@ config/features=PackedStringArray("4.7")
 
 enabled=PackedStringArray("res://addons/godot_super-wakatime/plugin.cfg")
 
+[gui]
+
+theme/custom_font="uid://bkeeeqjp87u53"
+
 [rendering]
 
 textures/canvas_textures/default_texture_filter=0
-environment/defaults/default_clear_color=Color(0.9049813, 0.63787955, 0.85636604, 1)
+environment/defaults/default_clear_color=Color(0.4596961, 0.237028, 0.27121374, 1)

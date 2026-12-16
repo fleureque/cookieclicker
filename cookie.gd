@@ -17,8 +17,9 @@ func _on_character_input_event(viewport: Node, event: InputEvent, shape_idx: int
 		%main_ui/Coins.text = "Coins: " + str(%shop.coins)
 		$CookieBody/CookieAnimationTimer.start(0.1)
 		$CookieBody/AnimatedSprite2D.animation = "clicked"
-		
+		%main_ui/Kitty.texture = load("res://kitty_yawn.png")
 
 
 func _on_cookie_animation_timer_timeout() -> void:
 	$CookieBody/AnimatedSprite2D.animation = "default"
+	%main_ui/Kitty.texture = load("res://kitty.png")

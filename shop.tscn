@@ -6,29 +6,31 @@
 script = ExtResource("1_viryw")
 
 [node name="add_click" type="Button" parent="." unique_id=1896561419]
-offset_left = 903.0
+offset_left = 863.0
 offset_top = 203.0
 offset_right = 1132.0
 offset_bottom = 258.0
+theme_override_font_sizes/font_size = 30
 text = "+1 cookie per click ($20)"
 
 [node name="Stats" type="Label" parent="." unique_id=1726337241]
 unique_name_in_owner = true
-offset_left = 909.0
+offset_left = 868.0
 offset_top = 35.0
 offset_right = 1118.0
-offset_bottom = 162.0
+offset_bottom = 182.0
+theme_override_font_sizes/font_size = 28
 text = "1 click = 1 cookie!
 (1 cookie = 1 coin)
-Grandmas: 0
 Love: 0 (get love from unlocking story chapters)"
 autowrap_mode = 3
 
 [node name="add_oven" type="Button" parent="." unique_id=994365501]
-offset_left = 910.0
-offset_top = 277.0
-offset_right = 1127.0
-offset_bottom = 308.0
+offset_left = 861.0
+offset_top = 272.0
+offset_right = 1131.0
+offset_bottom = 309.0
+theme_override_font_sizes/font_size = 30
 text = "add oven (2 cookies/sec)"
 
 [connection signal="pressed" from="add_click" to="." method="_on_add_click_pressed"]

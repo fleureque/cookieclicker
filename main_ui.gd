@@ -40,8 +40,7 @@ func _on_speed_up_pressed() -> void:
 		
 func reassign_stats():
 	%shop/Stats.text = ("1 click = " + str(%shop.cookie_increment) + 
-		" cookies!\n(1 cookie = 1 coin)" 
-		+ "\nGrandmas: " + str(%shop.grandmas) + 
+		" cookies!\n(1 cookie = 1 coin)" +
 		"\nLove: " + str(%shop.love)
 		+ " (get love from unlocking story chapters)")
 

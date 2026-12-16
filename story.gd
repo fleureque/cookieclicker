@@ -1,7 +1,7 @@
 extends Control
 var unlock_cookies = 20
 var starting = true
-const STORY = {0: [], 1:
+const STORY = {0: ["Story will unlock as you continue."], 1:
 	["The room smells of brown sugar and warm batter. As you breathe it in, your spine tingles pleasantly.",
 	"The room smells of brown sugar and warm batter. As you breathe it in, your spine tingles pleasantly.",
 	"Your body's instantly calmed by the familiar scent, but your mind is anything but.",
@@ -37,6 +37,7 @@ func _on_show_chapter_pressed() -> void:
 	var chapter = self.get_meta("chapter")
 	var max_lines = len(STORY[chapter])
 	if %cookie.clicks > unlock_cookies and line==max_lines:
+		
 		$ClickToContinue.text = "Click to Continue"
 		%shop.love += 1
 		%shop/Stats.text = ("1 click = " + str(%shop.cookie_increment) + 
@@ -48,8 +49,7 @@ func _on_show_chapter_pressed() -> void:
 		self.set_meta("chapter", chapter + 1)
 		show_line()
 		unlock_cookies *= 2
-		$ShowChapter.text = ("Next chapter needs " + str(unlock_cookies)
-		+ " cookies to unlock. (Finish current chapter first)")
+		
 	
 	#$ClickToContinue.text = "max lines, current lines, chapter" + str(max_lines)+ " "+ str(line) + " "+str(chapter)
 		
@@ -60,9 +60,10 @@ func _on_click_to_continue_pressed() -> void:
 	var chapter = self.get_meta("chapter")
 	var max_lines = len(STORY[chapter])
 	if line < max_lines:
+		$ShowChapter.text = ("Finish current chapter first")
 		self.set_meta("line", line + 1)
 		$TextBox.text = STORY[chapter][line]
-	if line==max_lines:
+	if line == max_lines:
 		$ClickToContinue.text = "Unlock next chapter to continue."
 		if %cookie.clicks < unlock_cookies:
 			$ShowChapter.text = ("You need " + str(unlock_cookies - %cookie.clicks) + " more cookies to unlock the next chapter.")

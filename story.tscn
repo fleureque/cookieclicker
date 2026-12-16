@@ -14,27 +14,31 @@ metadata/chapter = 0
 
 [node name="TextBox" type="Label" parent="." unique_id=1894620573]
 layout_mode = 0
-offset_left = 48.0
-offset_top = 460.0
-offset_right = 438.0
+offset_left = 38.0
+offset_top = 475.0
+offset_right = 665.0
 offset_bottom = 578.0
+theme_override_font_sizes/font_size = 30
 autowrap_mode = 3
 
 [node name="ShowChapter" type="Button" parent="." unique_id=1877058855]
 layout_mode = 0
 offset_left = 43.0
 offset_top = 406.0
-offset_right = 196.0
-offset_bottom = 437.0
-text = "Show next chapter (20 cookies needed)"
+offset_right = 349.0
+offset_bottom = 464.0
+theme_override_font_sizes/font_size = 26
+text = "Show next chapter ($20)"
+autowrap_mode = 3
 
 [node name="ClickToContinue" type="Button" parent="." unique_id=1106402289]
 layout_mode = 0
-offset_left = 54.0
+offset_left = 39.0
 offset_top = 592.0
-offset_right = 212.0
+offset_right = 352.0
 offset_bottom = 635.0
-text = "Click to continue"
+theme_override_font_sizes/font_size = 30
+text = "Click to start story"
 
 [connection signal="pressed" from="ShowChapter" to="." method="_on_show_chapter_pressed"]
 [connection signal="pressed" from="ClickToContinue" to="." method="_on_click_to_continue_pressed"]

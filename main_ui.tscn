@@ -14,40 +14,45 @@ script = ExtResource("1_2ppmm")
 
 [node name="toggle_shop_vis" type="Button" parent="." unique_id=1494389059]
 layout_mode = 0
-offset_left = 1046.0
-offset_top = 556.0
-offset_right = 1133.0
-offset_bottom = 587.0
+offset_left = 1019.0
+offset_top = 561.0
+offset_right = 1139.0
+offset_bottom = 599.0
+theme_override_font_sizes/font_size = 32
 text = "Hide Shop"
 
 [node name="speed_up" type="Button" parent="." unique_id=1394595456]
 layout_mode = 0
-offset_left = 763.0
-offset_top = 509.0
-offset_right = 1138.0
-offset_bottom = 540.0
+offset_left = 736.0
+offset_top = 479.0
+offset_right = 1141.0
+offset_bottom = 547.0
+theme_override_font_sizes/font_size = 32
 text = "Speed up cookie (2x), earn 3x cookies! (Inactive)"
+autowrap_mode = 3
 
 [node name="Coins" type="Label" parent="." unique_id=1173964840]
 layout_mode = 0
 offset_left = 467.0
 offset_top = 10.0
-offset_right = 528.0
-offset_bottom = 33.0
-theme_override_font_sizes/font_size = 25
+offset_right = 584.0
+offset_bottom = 46.0
+theme_override_font_sizes/font_size = 50
 text = "Coins: 0"
 
 [node name="about" type="Button" parent="." unique_id=1471734555]
 layout_mode = 0
 offset_right = 248.0
 offset_bottom = 77.0
+theme_override_font_sizes/font_size = 30
 text = "Show Credits"
 autowrap_mode = 3
 metadata/expanded = false
 
 [node name="Kitty" type="Sprite2D" parent="." unique_id=1747415169]
-position = Vector2(648, 577)
-scale = Vector2(4.3125, 4.28125)
+position = Vector2(351, 70)
+rotation = 3.1415927
+scale = Vector2(4.3125, 4.359375)
 texture = ExtResource("2_w37m7")
 
 [connection signal="pressed" from="toggle_shop_vis" to="." method="_on_toggle_shop_vis_pressed"]
