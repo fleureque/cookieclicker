@@ -1,7 +1,7 @@
 # CookieClicker
 
 ## Demo link
-Sorry! Doesn't have a demo at the moment, I'll post one once I'm happy enough with its progress
+[Here!](https://github.com/fleureque/cookieclicker)
 
 ## Project Description
 It's a very simple cookie clicker game, but the cookie moves around! (just from left to right at a constant speed for now). As you play and get more cookies, you can progress through the story of your bakery. It's meant to be a game about the bittersweetness of growing up.
@@ -16,8 +16,11 @@ Code by fleureque, Art + some story by sty.bry.
 ## Current Features
 - Hide/Show Shop
 - Add cookies per click
-- Cookie moves from left to right
+- Cookie moves from left to right, AND up and down!
 - Cookie speed-up multiplier mechanic
+- Auto clickers and upgrade possibilities
+- Story (only 2 chapters for now)
 
 ## Screenshots
-None so far...
+<img width="570" height="334" alt="image" src="https://github.com/user-attachments/assets/60074d86-8660-4daf-8634-c30f3187ddc9" />
+
