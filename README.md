@@ -1,7 +1,7 @@
 # CookieClicker
 
 ## Demo link/How to Run
-[You can play it directly from your browser, here!](https://fleureque.itch.io/cookie-clicker) (https://fleureque.itch.io/cookie-clicker)
+You can play it directly from your browser, here! (https://fleureque.itch.io/cookie-clicker)
 
 
 ## Project Description
