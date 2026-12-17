@@ -23,7 +23,7 @@ text = "Hide Shop"
 
 [node name="speed_up" type="Button" parent="." unique_id=1394595456]
 layout_mode = 0
-offset_left = 736.0
+offset_left = 811.0
 offset_top = 479.0
 offset_right = 1141.0
 offset_bottom = 547.0

@@ -16,7 +16,7 @@ metadata/chapter = 0
 layout_mode = 0
 offset_left = 38.0
 offset_top = 475.0
-offset_right = 730.0
+offset_right = 767.0
 offset_bottom = 578.0
 theme_override_font_sizes/font_size = 30
 autowrap_mode = 3
@@ -28,15 +28,15 @@ offset_top = 406.0
 offset_right = 349.0
 offset_bottom = 464.0
 theme_override_font_sizes/font_size = 26
-text = "Show next chapter ($20)"
+text = "STORY -> click below! "
 autowrap_mode = 3
 
 [node name="ClickToContinue" type="Button" parent="." unique_id=1106402289]
 layout_mode = 0
-offset_left = 39.0
-offset_top = 592.0
-offset_right = 352.0
-offset_bottom = 635.0
+offset_left = 40.0
+offset_top = 586.0
+offset_right = 353.0
+offset_bottom = 641.0
 theme_override_font_sizes/font_size = 30
 text = "Click to start story"
 

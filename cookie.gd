@@ -19,6 +19,7 @@ func _on_character_input_event(viewport: Node, event: InputEvent, shape_idx: int
 		$CookieBody/AnimatedSprite2D.animation = "clicked"
 		%main_ui/Kitty.texture = load("res://kitty_yawn.png")
 		$CookieAdd.text = "+ " + str(cookie_increment)
+		%story.change_ctc_display()
 
 
 func _on_cookie_animation_timer_timeout() -> void:

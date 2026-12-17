@@ -1,6 +1,6 @@
 extends Node2D
 
-var coins = 300
+var coins = 0
 var cookie_increment = 1
 var upgrade_price = 20
 var love = 0
@@ -29,7 +29,7 @@ func modify_stats():
 	
 	
 func _on_add_click_pressed() -> void:
-	if coins > upgrade_price:
+	if coins >= upgrade_price:
 		cookie_increment += 1
 		coins -= upgrade_price
 		upgrade_price = int(upgrade_price * 2.5)
@@ -40,7 +40,7 @@ func _on_add_click_pressed() -> void:
 
 
 func _on_add_oven_pressed() -> void:
-	if coins > oven_price:
+	if coins >= oven_price:
 		coins -= oven_price
 		ovens += 1
 		oven_price = int(oven_price * 1.3)
@@ -68,11 +68,16 @@ func _on_second_timer_timeout() -> void:
 		%cookie.clicks += mixer_increment
 	
 	modify_stats()
+	modify_display()
+	%story.change_ctc_display()
 	
 	$SecondTimer.start(1)
 	$FlashTimer.start(0.3)
 	
 
+func modify_display():
+	%main_ui/Coins.text = "Coins: " + str(coins)
+	%cookie/ClicksCounter.text = "Cookies: " + str(%cookie.clicks)
 
 func _on_flash_timer_timeout() -> void:
 	if $OvenIncrement.text:
@@ -84,7 +89,7 @@ func _on_flash_timer_timeout() -> void:
 
 
 func _on_add_tank_pressed() -> void:
-	if coins > tank_price:
+	if coins >= tank_price:
 		coins -= tank_price
 		tanks += 1
 		tank_price = int(tank_price * 1.4)
@@ -92,7 +97,7 @@ func _on_add_tank_pressed() -> void:
 
 
 func _on_add_mixer_pressed() -> void:
-	if coins > mixer_price:
+	if coins >= mixer_price:
 		coins -= mixer_price
 		mixers += 1
 		mixer_price = int(mixer_price * 1.9)
