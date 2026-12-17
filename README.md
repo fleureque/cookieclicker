@@ -1,7 +1,7 @@
 # CookieClicker
 
 ## Demo link
-[Here!](https://github.com/fleureque/cookieclicker)
+[Here!](https://fleureque.itch.io/cookie-clicker) (https://fleureque.itch.io/cookie-clicker)
 
 ## Project Description
 It's a very simple cookie clicker game, but the cookie moves around! (just from left to right at a constant speed for now). As you play and get more cookies, you can progress through the story of your bakery. It's meant to be a game about the bittersweetness of growing up.
